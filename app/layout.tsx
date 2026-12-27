@@ -28,6 +28,10 @@ const data = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://larder.adityasawant.dev"),
+  alternates: { canonical: "./" },
+  openGraph: { type: "website", siteName: "Larder", url: "./" },
+  twitter: { card: "summary_large_image" },
   title: "Larder",
   description: "Track what's in your pantry, and what to grab next.",
 };
